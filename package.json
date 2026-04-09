@@ -15,7 +15,7 @@
         "@xterm/addon-unicode11": "^0.8.0",
         "@xterm/xterm": "^5.5.0",
         "terser": "^5.31.3",
-        "vite": "^6.3.5",
+        "vite": "^6.4.2",
         "vite-plugin-compression2": "^2.2.0"
     }
 }
